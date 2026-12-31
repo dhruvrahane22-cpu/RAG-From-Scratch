@@ -1,0 +1,27 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Uploaded documents
+data/documents/
+data/documents/*.pdf
+
+# Generated data and model files
+data/processed/
+models/
+*.npz
+*.pt
+*.pth
+
+# System files
+.DS_Store
+Thumbs.db
+*.log

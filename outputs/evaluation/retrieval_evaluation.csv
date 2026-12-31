@@ -1,0 +1,11 @@
+﻿question_number,question,category,expected_source,retrieved_sources,precision_at_3,source_hit_at_3,reciprocal_rank,first_correct_rank
+1,What is a Python dictionary?,Python dictionaries,Python_Fundamentals_for_RAG_Testing.pdf,Python_Fundamentals_for_RAG_Testing.pdf | Python_Fundamentals_for_RAG_Testing.pdf | Python_Fundamentals_for_RAG_Testing.pdf,1.0,1,1.0,1
+2,How can I add a new key-value pair to a Python dictionary?,Python dictionaries,Python_Fundamentals_for_RAG_Testing.pdf,Python_Fundamentals_for_RAG_Testing.pdf | Python_Fundamentals_for_RAG_Testing.pdf | Python_Fundamentals_for_RAG_Testing.pdf,1.0,1,1.0,1
+3,How do I update the value of an existing dictionary key?,Python dictionaries,Python_Fundamentals_for_RAG_Testing.pdf,Python_Fundamentals_for_RAG_Testing.pdf | Neo4j_Cypher_Classroom.pdf | Python_Fundamentals_for_RAG_Testing.pdf,0.6666666666666666,1,1.0,1
+4,How can I safely access a dictionary key that may not exist?,Python dictionaries,Python_Fundamentals_for_RAG_Testing.pdf,Python_Fundamentals_for_RAG_Testing.pdf | Python_Fundamentals_for_RAG_Testing.pdf | Python_Fundamentals_for_RAG_Testing.pdf,1.0,1,1.0,1
+5,How do I remove a key-value pair from a Python dictionary?,Python dictionaries,Python_Fundamentals_for_RAG_Testing.pdf,Python_Fundamentals_for_RAG_Testing.pdf | Python_Fundamentals_for_RAG_Testing.pdf | Python_Fundamentals_for_RAG_Testing.pdf,1.0,1,1.0,1
+6,How do I create a node in Neo4j using Cypher?,Neo4j nodes,Neo4j_Cypher_Classroom.pdf,Neo4j_Cypher_Classroom.pdf | Neo4j_Cypher_Classroom.pdf | Neo4j_Cypher_Classroom.pdf,1.0,1,1.0,1
+7,What is the purpose of MATCH in Neo4j?,Neo4j queries,Neo4j_Cypher_Classroom.pdf,Neo4j_Cypher_Classroom.pdf | Neo4j_Cypher_Classroom.pdf | Neo4j_Cypher_Classroom.pdf,1.0,1,1.0,1
+8,How can I create a FRIEND_OF relationship between two people?,Neo4j relationships,Neo4j_Cypher_Classroom.pdf,Neo4j_Cypher_Classroom.pdf | Neo4j_Cypher_Classroom.pdf | Neo4j_Cypher_Classroom.pdf,1.0,1,1.0,1
+9,How can I retrieve the name and age of a Person node?,Neo4j properties,Neo4j_Cypher_Classroom.pdf,Neo4j_Cypher_Classroom.pdf | Neo4j_Cypher_Classroom.pdf | Neo4j_Cypher_Classroom.pdf,1.0,1,1.0,1
+10,How can I count the relationships connected to each person?,Neo4j relationships,Neo4j_Cypher_Classroom.pdf,Neo4j_Cypher_Classroom.pdf | Neo4j_Cypher_Classroom.pdf | Neo4j_Cypher_Classroom.pdf,1.0,1,1.0,1
