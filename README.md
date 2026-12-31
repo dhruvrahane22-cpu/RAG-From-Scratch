@@ -33,6 +33,16 @@ This project implements a two-stage retrieval pipeline:
 The system uses semantic retrieval only. BM25 keyword search and
 LangChain are not used.
 
+## Application Screenshots
+
+### Document Assistant Interface
+
+![RAG Application](screenshots/app_overview.png)
+
+### Document Question Answering
+
+![RAG Response](screenshots/rag_response.png)
+
 ## Key Features
 
 - Upload and process multiple PDF documents.
